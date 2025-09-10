@@ -23,9 +23,12 @@ pub struct Bank {
     pub mint_address: Pubkey,
     pub total_deposits: u64,
     pub total_deposit_shares: u64,
+    pub total_borrowed: u64,
+    pub total_borrowed_shares: u64,
     pub liquidation_threshold: u64, // the LTV at which a loan is undercollateralized and can be liquidated. e.g. 80% = 8000 / 10000
     pub liquidation_bonus: u64, // % of liquidation that is sent to liquidator as bonus. e.g. 5% = 500 / 10000
     pub liquidation_close_factor: u64,
     pub max_ltv: u64, // loan to value ratio. DeFi loans are overcollateralized by design to protect lender from market volatility. // USDC usually has the highest LTV since it's a stablecoin (~85%) // SOL has a lower LTV since it's more volatile (~50%)
     pub last_updated: i64,
+    pub interest_rate: u64,
 }
