@@ -1,0 +1,27 @@
+// Understanding deposited amount and deposited shares
+
+In the context of decentralized finance (DeFi), deposited assets are the actual tokens you supply to a protocol, while a deposited asset share is a new token you receive that represents your proportional ownership of those assets in the protocol's liquidity pool. [1, 2]  
+Here is a more detailed breakdown of the differences: 
+Deposited assets 
+
+• Definition: The specific cryptocurrency tokens, such as ETH or USDC, that a user supplies to a DeFi protocol, like a lending platform or a decentralized exchange (DEX). 
+• Action: A user deposits or "stakes" their assets into a smart contract-managed liquidity pool. For a DEX, this might involve depositing an equivalent value of two different tokens to facilitate trading. 
+• Purpose: The deposited tokens provide liquidity for the protocol's operations, such as facilitating trades, issuing loans, or generating yield. 
+• Ownership: The protocol's smart contract takes temporary custody of the deposited assets. However, the user still owns the value of their assets and can retrieve them by redeeming their asset share tokens. [3, 4, 5, 6, 7]  
+
+Deposited asset share amount 
+
+• Definition: A different token, often called a Liquidity Provider (LP) token or deposit token, that is minted and given to a user in exchange for their deposited assets. 
+• Action: When a user deposits assets, the protocol's smart contract automatically issues a new token representing their claim on the underlying assets. The amount of these "share" tokens depends on the total size of the pool and the amount of the user's deposit. 
+• Purpose: This token serves as a receipt and an entitlement. It represents the user's proportional share of the assets and accrued rewards (like interest or trading fees) in the pool. 
+• Ownership: The deposited asset share token is a new asset in the user's wallet that can often be traded, transferred, or used in other DeFi protocols for further yield opportunities. [1, 2, 4, 8, 9]  
+
+Analogy: A bank vs. DeFi 
+A traditional bank deposit can help illustrate this concept: 
+
+• Deposited Asset: You hand the bank $1,000 cash to put into a savings account. 
+• Deposited Asset Share: The bank gives you a bankbook or digital record showing you own a $1,000 balance. The bank then uses your deposited funds to lend to other customers. Your record (or asset share) represents your claim to that money plus any interest earned. [10, 11, 12, 13, 14]  
+
+In DeFi, this process is tokenized and automated by smart contracts. You deposit ETH into a lending pool and receive a "receipt token" (your asset share) that represents your position in the pool. [15, 16, 17, 18, 19]  
+
+AI responses may include mistakes.
