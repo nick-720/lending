@@ -88,4 +88,3 @@ pub fn process_deposit(ctx: Context<Deposit>, amount: u64) -> Result<()> {
 
     Ok(())
 }
- 

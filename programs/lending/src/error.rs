@@ -6,4 +6,6 @@ pub enum ErrorCode {
     InsufficientFunds,
     #[msg("Borrow amount exceeds maximum allowable LTV.")]
     OverBorrowableAmount,
+    #[msg("Repay amount exceeds borrowed amount.")]
+    OverRepay,
 }

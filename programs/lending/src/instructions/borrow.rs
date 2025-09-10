@@ -117,17 +117,17 @@ pub fn process_borrow(ctx: Context<Borrow>, amount: u64) -> Result<()> {
     match ctx.accounts.mint.to_account_info().key() {
         key if key == user.usdc_address => {
             user.borrowed_usdc += amount;
-            user.borrowed_usdc_share += user_shares;
+            user.borrowed_usdc_shares += user_shares;
         },
         _ => {
             user.borrowed_sol += amount;
-            user.borrowed_sol_share += user_shares
+            user.borrowed_sol_shares += user_shares
         }
     }
     bank.total_borrowed += amount;
     bank.total_borrowed_shares += user_shares;
 
-
+    user.last_updated_borrowed = Clock::get()?.unix_timestamp;
 
     Ok(())
 

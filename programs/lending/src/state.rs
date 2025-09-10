@@ -7,13 +7,14 @@ pub struct User {
     pub deposited_sol: u64,
     pub deposited_sol_shares: u64, // shares represent your stake in the pool. the lender mints shares to the user when they deposit and burns them when they withdraw. if the pool grows (e.g., through interest payments), each share is worth more underlying asset.
     pub borrowed_sol: u64,
-    pub borrowed_sol_share: u64,
+    pub borrowed_sol_shares: u64,
     pub deposited_usdc: u64,
     pub deposited_usdc_shares: u64,
     pub borrowed_usdc: u64,
-    pub borrowed_usdc_share: u64,
+    pub borrowed_usdc_shares: u64,
     pub usdc_address: Pubkey,
     pub last_updated: i64,
+    pub last_updated_borrowed: i64,
 }
 
 #[account]
