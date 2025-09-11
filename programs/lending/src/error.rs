@@ -8,4 +8,6 @@ pub enum ErrorCode {
     OverBorrowableAmount,
     #[msg("Repay amount exceeds borrowed amount.")]
     OverRepay,
+    #[msg("User account is not undercollateralized.")]
+    NotUnderCollateralized,
 }
